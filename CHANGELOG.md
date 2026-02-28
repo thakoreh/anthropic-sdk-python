@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.84.1 (2026-02-28)
+
+Full Changelog: [v0.84.0...v0.84.1](https://github.com/anthropics/anthropic-sdk-python/compare/v0.84.0...v0.84.1)
+
+### Bug Fixes
+
+* **tool runner:** propagate container_id for programmatic tool calling ([#1462](https://github.com/anthropics/anthropic-sdk-python/issues/1462)) ([3ae7ff6](https://github.com/anthropics/anthropic-sdk-python/commit/3ae7ff6ff7af8a881706ae8068b1040a23c96fbd))
+
+
+### Chores
+
+* **ci:** bump uv version ([09656ac](https://github.com/anthropics/anthropic-sdk-python/commit/09656acef77fa459d30d811bd51aa780a567182b))
+
 ## 0.84.0 (2026-02-25)
 
 Full Changelog: [v0.83.0...v0.84.0](https://github.com/anthropics/anthropic-sdk-python/compare/v0.83.0...v0.84.0)
